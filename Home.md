@@ -39,6 +39,14 @@ oauth-web 是 CoreFlow 的 **SSO 登录前端**（OAuth 2.1 授权中心的 Web 
 | 安全 | 私密漏洞报告已开启；CodeQL 代码扫描已接入（每周一定时 + push main） |
 | 分支保护 | main：必检 CI、禁强推 / 禁删除 |
 
+## 维基页面
+
+| 页面 | 内容 |
+| --- | --- |
+| [[Release-Process]] | 发版流程：release-web.mjs 用法、提交判据、嵌套仓注意事项 |
+| [[Roadmap]] | 路线图：主题热更 L3 的 P0–P3 分期 + 当前重点 |
+| [[ADR]] | 架构决策记录：0001 独立仓拆分 / 0002 view ≡ pkg |
+
 ## 开发速查
 
 - **两种依赖形态**：单仓 npm 版 / monorepo 源码直供（`config/aliases.ts` 条件注册，上级无 `packages/` 时回落 npm 版）
@@ -57,4 +65,3 @@ oauth-web 是 CoreFlow 的 **SSO 登录前端**（OAuth 2.1 授权中心的 Web 
 ---
 
 *创建于 2026-10-16*
-
